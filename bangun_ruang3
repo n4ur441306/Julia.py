@@ -1,0 +1,41 @@
+# Kalkulator Luas Bangun Datar
+# Dibuat oleh: aulia rahmadani
+
+print("KALKULATOR LUAS BANGUN DATAR")
+print("Dibuat oleh: aulia rahmadani")
+print("1. Trapesium")
+print("2. Persegi Panjang")
+print("3. Jajar Genjang")
+print("4. Belah Ketupat")
+
+pilih = input("Pilih nomor 1-4: ")
+
+if pilih == "1":
+    a = float(input("Masukin sisi atas: "))
+    b = float(input("Masukin sisi bawah: "))
+    t = float(input("Masukin tinggi: "))
+    luas = 0.5 * (a + b) * t
+    print("Luas Trapesium:", luas)
+
+elif pilih == "2":
+    p = float(input("Masukin panjang: "))
+    l = float(input("Masukin lebar: "))
+    luas = p * l
+    print("Luas Persegi Panjang:", luas)
+
+elif pilih == "3":
+    a = float(input("Masukin alas: "))
+    t = float(input("Masukin tinggi: "))
+    luas = a * t
+    print("Luas Jajar Genjang:", luas)
+
+elif pilih == "4":
+    d1 = float(input("Masukin diagonal 1: "))
+    d2 = float(input("Masukin diagonal 2: "))
+    luas = 0.5 * d1 * d2
+    print("Luas Belah Ketupat:", luas)
+
+else:
+    print("Nomornya salah, pilih 1-4 aja ya")
+
+print("Terima kasih! - aulia rahmadani")
